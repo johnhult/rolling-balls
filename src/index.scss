@@ -1,0 +1,85 @@
+:root {
+  --font-display: "Wendy One", cursive;
+  --font-body: "Nunito", "Comic Sans MS", cursive, sans-serif;
+
+  /* Spacing scale */
+  --space-none: 0px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 32px;
+  --space-lg: 48px;
+  --space-xl: 64px;
+  --space-2xl: 128px;
+
+  /* Colour palette */
+  --color-dark-teal: #19535f;
+  --color-dark-teal-contrast: #ffffff;
+  --color-deep-ocean: #0b7a75;
+  --color-deep-ocean-contrast: #ffffff;
+  --color-pale-oak: #d7c9aa;
+  --color-pale-oak-contrast: #0d0f12;
+  --color-dark-wine: #7b2d26;
+  --color-dark-wine-contrast: #ffffff;
+  --color-platinum: #f0f3f5;
+  --color-platinum-contrast: #0d0f12;
+  --color-black: #0d0f12;
+  --color-black-contrast: #ffffff;
+  --color-white: #ffffff;
+  --color-white-contrast: #0d0f12;
+  --color-dark: #111827;
+  --color-dark-contrast: #ffffff;
+  --color-light: #dde4ed;
+  --color-light-contrast: #0d0f12;
+
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}

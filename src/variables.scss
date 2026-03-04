@@ -1,0 +1,72 @@
+$color-dark-contrast: #ffffff;
+$color-light-contrast: #0d0f12;
+
+// ── Palette ────────────────────────────────────────────────────────────
+$color-dark-teal: #19535f;
+$color-dark-teal-contrast: $color-dark-contrast;
+
+$color-deep-ocean: #0b7a75;
+$color-deep-ocean-contrast: $color-dark-contrast;
+
+$color-pale-oak: #d7c9aa;
+$color-pale-oak-contrast: $color-light-contrast;
+
+$color-dark-wine: #7b2d26;
+$color-dark-wine-contrast: $color-dark-contrast;
+
+$color-platinum: #f0f3f5;
+$color-platinum-contrast: $color-light-contrast;
+
+// ── Neutrals ─────────────────────────────────────────────────────────────
+$color-black: #0d0f12;
+$color-black-contrast: $color-dark-contrast;
+
+$color-white: #ffffff;
+$color-white-contrast: $color-light-contrast;
+
+$color-dark: #111827;
+$color-dark-contrast: $color-dark-contrast;
+
+$color-light: #dde4ed;
+$color-light-contrast: $color-light-contrast;
+
+// ── Map for @each loops ───────────────────────────────────────────────────
+// Each entry: "name": (color, contrast-color)
+$colors: (
+  "darkTeal": (
+    $color-dark-teal,
+    $color-dark-teal-contrast,
+  ),
+  "deepOcean": (
+    $color-deep-ocean,
+    $color-deep-ocean-contrast,
+  ),
+  "paleOak": (
+    $color-pale-oak,
+    $color-pale-oak-contrast,
+  ),
+  "darkWine": (
+    $color-dark-wine,
+    $color-dark-wine-contrast,
+  ),
+  "platinum": (
+    $color-platinum,
+    $color-platinum-contrast,
+  ),
+  "black": (
+    $color-black,
+    $color-black-contrast,
+  ),
+  "white": (
+    $color-white,
+    $color-white-contrast,
+  ),
+  "dark": (
+    $color-dark,
+    $color-dark-contrast,
+  ),
+  "light": (
+    $color-light,
+    $color-light-contrast,
+  ),
+);

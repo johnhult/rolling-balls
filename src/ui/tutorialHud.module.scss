@@ -1,0 +1,132 @@
+.hud {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Leave button — top-left ─────────────────────────────────────────── */
+
+.leaveBtn {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  pointer-events: all;
+}
+
+/* ── Controls guide — bottom-center ──────────────────────────────────── */
+
+.controlsGuide {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 32px;
+}
+
+/* ── Each control group (WASD / Space) ───────────────────────────────── */
+
+.controlGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.controlLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  font-size: calc(13rem / 16);
+  color: rgba(255, 255, 255, 0.7);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* ── WASD key grid ───────────────────────────────────────────────────── */
+
+.wasdGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 56px);
+  grid-template-rows: repeat(2, 56px);
+  gap: 4px;
+  justify-items: center;
+}
+
+.keyW {
+  grid-column: 2;
+  grid-row: 1;
+}
+.keyA {
+  grid-column: 1;
+  grid-row: 2;
+}
+.keyS {
+  grid-column: 2;
+  grid-row: 2;
+}
+.keyD {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+/* ── Single key cap (game-button style, square) ──────────────────────── */
+
+.keyCap {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.keyCap .shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.keyCap .keyLabel {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-family: var(--font-display);
+  font-size: calc(20rem / 16);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  padding-bottom: 2px;
+}
+
+/* ── Space bar (wider) ───────────────────────────────────────────────── */
+
+.spaceBar {
+  position: relative;
+  width: 176px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spaceBar .shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.spaceBar .keyLabel {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-family: var(--font-display);
+  font-size: calc(18rem / 16);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  padding-bottom: 2px;
+}

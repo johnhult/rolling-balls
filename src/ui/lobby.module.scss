@@ -1,0 +1,157 @@
+.hint {
+  margin: 0;
+}
+
+.code {
+  font-family: var(--font-display);
+  background: rgba(0, 0, 0, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: var(--space-xs) var(--space-sm);
+  color: white;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+  user-select: all;
+  font-size: calc(36rem / 16);
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+}
+
+.input {
+  font-size: calc(22rem / 16);
+  width: 100%;
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+    font-style: italic;
+  }
+
+  &:focus {
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+.status {
+  margin-top: var(--space-md);
+  min-height: 22px;
+}
+
+.waiting {
+  color: rgba(255, 255, 255, 0.5);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.starting {
+  color: #6aff6a;
+}
+
+.error {
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+// ── Player slots ─────────────────────────────────────────────────────────────
+
+// "You" row — single box centered above the other three
+.mySlotRow {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-xs);
+}
+
+.mySlot.mySlot {
+  width: 100%;
+  justify-content: center;
+  border-width: 2px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
+  padding-top: var(--space-sm);
+  padding-bottom: var(--space-sm);
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xs);
+  width: 100%;
+  margin-bottom: var(--space-xs);
+}
+
+.slot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  border-left-width: 3px;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+
+.slotFilled {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.slotEmpty {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.slotDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+// Per-slot accent colours
+.slotColor0 {
+  &.slotFilled {
+    border-left-color: #4ade80;
+  }
+  .slotDot {
+    background: #4ade80;
+  }
+}
+.slotColor1 {
+  &.slotFilled {
+    border-left-color: #60a5fa;
+  }
+  .slotDot {
+    background: #60a5fa;
+  }
+}
+.slotColor2 {
+  &.slotFilled {
+    border-left-color: #fb923c;
+  }
+  .slotDot {
+    background: #fb923c;
+  }
+}
+.slotColor3 {
+  &.slotFilled {
+    border-left-color: #c084fc;
+  }
+  .slotDot {
+    background: #c084fc;
+  }
+}

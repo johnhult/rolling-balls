@@ -1,0 +1,127 @@
+.hud {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Top bar: four player boxes ─────────────────────────────────────────── */
+
+.playerBar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+.playerBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 100px;
+  padding: 6px 12px 8px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+
+  &.local {
+    border-color: var(--slot-color);
+    box-shadow:
+      0 0 12px color-mix(in srgb, var(--slot-color) 40%, transparent),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  &.emptySlot {
+    opacity: 0.25;
+  }
+
+  &.dead {
+    opacity: 0.4;
+    transform: scale(0.95);
+  }
+}
+
+.playerLabel {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--slot-color);
+  font-size: calc(11rem / 16);
+  line-height: 1;
+}
+
+/* ── Life dots ──────────────────────────────────────────────────────────── */
+
+.lives {
+  display: flex;
+  gap: 4px;
+}
+
+.lifeIcon {
+  font-size: calc(16rem / 16);
+  line-height: 1;
+  transition: opacity 0.2s;
+
+  &.filled {
+    opacity: 1;
+  }
+
+  &.empty {
+    color: #555;
+    opacity: 0.35;
+  }
+}
+
+/* ── Overlays ───────────────────────────────────────────────────────────── */
+
+.countdownOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.countdown {
+  font-size: clamp(6rem, 20vw, 12rem);
+  color: white;
+  text-shadow:
+    0 0 40px rgba(0, 0, 0, 0.8),
+    0 4px 16px rgba(0, 0, 0, 0.6);
+  animation: pop 0.25s ease-out;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.gameOverOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.gameOver {
+  color: #ff4444;
+  letter-spacing: 0.15em;
+  text-shadow:
+    0 0 30px rgba(255, 68, 68, 0.5),
+    0 4px 16px rgba(0, 0, 0, 0.6);
+}

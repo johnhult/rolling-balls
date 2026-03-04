@@ -1,0 +1,89 @@
+@use "../variables" as *;
+
+.typography {
+  margin: 0;
+}
+
+/* Display — Wendy One, page-level headings */
+.ty-display {
+  font-family: var(--font-display);
+  font-size: calc(40rem / 16);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Display sm — Wendy One, section headings / lobby code / HUD */
+.ty-display-sm {
+  font-family: var(--font-display);
+  font-size: calc(22rem / 16);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Label — Wendy One, button labels */
+.ty-label {
+  font-family: var(--font-display);
+  font-size: calc(26rem / 16);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Label sm — Wendy One, status messages */
+.ty-label-sm {
+  font-family: var(--font-display);
+  font-size: calc(16rem / 16);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Body — Nunito, base body copy */
+.ty-body {
+  font-family: var(--font-body);
+  font-size: calc(16rem / 16);
+  font-weight: 600;
+}
+
+/* Body sm — Nunito, secondary UI labels / back links */
+.ty-body-sm {
+  font-family: var(--font-body);
+  font-size: calc(14rem / 16);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Caption — Nunito, hints / sub-hints */
+.ty-caption {
+  font-family: var(--font-body);
+  font-size: calc(12rem / 16);
+  font-weight: 400;
+}
+
+/* Error — Nunito, validation / error messages */
+.ty-error {
+  font-family: var(--font-body);
+  font-size: calc(14rem / 16);
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+// ── Color utilities ────────────────────────────────────────────────────────
+// .ty-color-{name}          — apply palette color as text color
+// .ty-color-{name}-contrast — apply the accessible contrast color
+@each $name, $values in $colors {
+  $color: nth($values, 1);
+  $contrast: nth($values, 2);
+
+  .ty-color-#{$name} {
+    color: $color;
+  }
+
+  .ty-color-#{$name}-contrast {
+    color: $contrast;
+  }
+}
